@@ -1108,7 +1108,7 @@ table.months td .rm svg { width: 14px; height: 14px; }
   function sendSummary() { return S.summarize(state.days, sendRange[0], sendRange[1], state.settings); }
   function hoursWord(min) { var h = S.formatHours(min, 'decimal'); return h + (h === '1' ? ' hour' : ' hours'); }
   function sendText(sum) {
-    var lines = ['Hours for ' + S.rangeLabel(sum.start, sum.end)], ex = expenseTotal();
+    var lines = ["Hi, here's the hours for:", S.rangeLabel(sum.start, sum.end)], ex = expenseTotal();
     if (!sum.rows.length && !ex) { lines.push('No hours logged.'); return lines.join('\n'); }
     if (!sum.rows.length) lines.push('No hours logged.');
     else if (sum.rows.length === 1) {

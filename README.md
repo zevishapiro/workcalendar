@@ -73,7 +73,8 @@ set From and To yourself. It shows the date range, total hours, your rate and
 the amount, with no day-by-day detail:
 
 ```
-Hours for Sep 6 – 10, 2026
+Hi, here's the hours for:
+Sep 6 – 10, 2026
 36 hours at $50/hour = $1,800
 ```
 
